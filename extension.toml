@@ -1,0 +1,15 @@
+id = "tablegen"
+name = "TableGen"
+description = "TableGen (.td) language support powered by tablegen-lsp"
+version = "0.1.0"
+schema_version = 1
+authors = ["SiHuaN <sihuan@sakuya.love>"]
+repository = "https://github.com/sihuan/zed-tablegen"
+
+[language_servers.tablegen-lsp]
+name = "tablegen-lsp"
+languages = ["TableGen"]
+
+[grammars.tablegen]
+repository = "https://github.com/tree-sitter-grammars/tree-sitter-tablegen"
+commit = "b1170880c61355aaf38fc06f4af7d3c55abdabc4"
